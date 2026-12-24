@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications",
+    "badges": "Badges",
+    "cv": "CV",
+    "contact": "Contact",
+    "menu": "Toggle navigation"
+  },
+  "hero": {
+    "title": "Adi Memeti",
+    "badge": "Available for Opportunities",
+    "subtitle": "Data Science Intern",
+    "description": "Passionate Data Science Intern focusing on Machine Learning and Data Analytics to solve complex problems with data-driven insights.",
+    "cta_primary": "View My Work",
+    "cta_secondary": "Download CV",
+    "scroll": "Explore more",
+    "card_data_science": "Data Science",
+    "card_machine_learning": "Machine Learning",
+    "card_ai_enthusiast": "AI Enthusiast"
+  },
+  "about": {
+    "education_label": "Current Education",
+    "education_title": "University of Prishtina",
+    "education_faculty": "Faculty of Electrical and Computer Engineering (FIEK)",
+    "education_program": "Program: Computer and Software Engineering",
+    "title": "About Me",
+    "title_span": "Me",
+    "description": "I am a Data Science Intern with a strong passion for AI and Machine Learning.",
+    "core_focus_label": "Core Focus",
+    "core_focus_value": "Deep Learning, Predictive Analytics, and Software Architecture",
+    "approach_label": "Approach",
+    "approach_value": "Combining theoretical AI research with production-grade engineering",
+    "internship_label": "Current Internship",
+    "internship_title": "Data Science Intern",
+    "internship_description": "Currently completing the practical part of my Data Science internship at Tectigon Academy.",
+    "internship_date": "Since 6 August · Ongoing"
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "title_span": "Skills",
+    "categories": {
+      "programming": {
+        "title": "Programming",
+        "items": ["Python", "SQL", "Flask", "FastAPI"]
+      },
+      "data_science": {
+        "title": "Data Science",
+        "items": ["Pandas", "NumPy", "Scikit-learn"]
+      },
+      "machine_learning": {
+        "title": "Machine Learning",
+        "items": ["Regression", "Classification", "Feature Engineering", "Model Evaluation"]
+      },
+      "data_analytics": {
+        "title": "Data Analytics",
+        "items": ["Power BI", "Tableau", "SQL", "Data Cleaning", "EDA"]
+      },
+      "tools": {
+        "title": "Tools",
+        "items": ["Git", "GitHub", "VS Code", "Excel"]
+      }
+    }
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "title_span": "Projects",
+    "placeholder_desc": "Project description based on technical implementation and results.",
+    "view_github": "View on GitHub",
+    "live_demo": "Live Demo",
+    "in_progress": "In Progress",
+    "completed": "Completed"
+  },
+  "certifications": {
+    "title": "Certifications",
+    "title_span": "Certifications",
+    "verify": "Verify Credential"
+  },
+  "badges": {
+    "title": "Professional Badges",
+    "title_span": "Badges",
+    "verify": "View Badge"
+  },
+  "cv": {
+    "title": "Curriculum Vitae",
+    "title_span": "Vitae",
+    "description": "Download my professional CV in your preferred language.",
+    "download": "Download PDF",
+    "view": "View PDF",
+    "en": "English CV",
+    "sq": "Albanian CV"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "title_span": "Touch",
+    "description": "I'm always open to discussing new opportunities, collaborations, or technical challenges.",
+    "email": "Email Me",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "assistant": {
+    "eyebrow": "AI ASSISTANT",
+    "title": "Adi's AI Assistant",
+    "description": "Ask general questions or learn more about Adi's work.",
+    "status": "Online",
+    "placeholder": "Ask a question...",
+    "send": "Send message",
+    "clear": "Clear chat",
+    "open": "Open AI Assistant",
+    "retry": "Try again",
+    "close": "Close AI Assistant",
+    "greeting": "Hello! Ask me anything about Adi's work, skills, projects, or experience."
+  },
+  "pipeline": {
+    "eyebrow": "SYSTEM OVERVIEW",
+    "home_title": "How I build",
+    "home_description": "A connected workflow from product interfaces to reliable, real-time AI experiences.",
+    "technology_title": "Technology & delivery",
+    "technology_description": "The architecture, deployment path, and measurable outcomes behind my work."
+  },
+  "footer": {
+    "copyright": "© 2026 Adi Memeti. All rights reserved.",
+    "text": "Built with passion for Data Science and AI."
+  }
+}

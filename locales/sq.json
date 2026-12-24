@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Kreu",
+    "about": "Rreth meje",
+    "skills": "Aftësitë",
+    "projects": "Projektet",
+    "certifications": "Certifikimet",
+    "badges": "Distinktivët",
+    "cv": "CV",
+    "contact": "Kontakti",
+    "menu": "Hap ose mbyll navigimin"
+  },
+  "hero": {
+    "title": "Adi Memeti",
+    "badge": "I disponueshëm për mundësi të reja",
+    "subtitle": "Praktikant i Data Science",
+    "description": "Praktikant i apasionuar i Data Science, i fokusuar në Machine Learning dhe Analitikën e të Dhënave për të zgjidhur probleme komplekse.",
+    "cta_primary": "Shih Punën Time",
+    "cta_secondary": "Shkarko CV-në",
+    "scroll": "Eksploro më shumë",
+    "card_data_science": "Shkenca e të Dhënave",
+    "card_machine_learning": "Machine Learning",
+    "card_ai_enthusiast": "Entuziast i AI"
+  },
+  "about": {
+    "education_label": "Arsimi aktual",
+    "education_title": "Universiteti i Prishtinës",
+    "education_faculty": "Fakulteti i Inxhinierisë Elektrike dhe Kompjuterike (FIEK)",
+    "education_program": "Programi: Inxhinieri Kompjuterike dhe Softuerike",
+    "title": "Rreth meje",
+    "title_span": "meje",
+    "description": "Jam një praktikant i Data Science me një pasion të fortë për AI dhe Machine Learning.",
+    "core_focus_label": "Fokusi kryesor",
+    "core_focus_value": "Deep Learning, analitika parashikuese dhe arkitektura teknike",
+    "approach_label": "Qasja",
+    "approach_value": "Kombinoj kërkimin teorik në AI me inxhinierinë e gatshme për prodhim",
+    "internship_label": "Praktika aktuale",
+    "internship_title": "Praktikant i Data Science",
+    "internship_description": "Aktualisht po përfundoj pjesën praktike të praktikës sime në Data Science në Tectigon Academy.",
+    "internship_date": "Që nga 6 gushti · Në vazhdim"
+  },
+  "skills": {
+    "title": "Aftësitë teknike",
+    "title_span": "Aftësitë",
+    "categories": {
+      "programming": {
+        "title": "Programimi",
+        "items": ["Python", "SQL", "Flask", "FastAPI"]
+      },
+      "data_science": {
+        "title": "Shkenca e të Dhënave",
+        "items": ["Pandas", "NumPy", "Scikit-learn"]
+      },
+      "machine_learning": {
+        "title": "Machine Learning",
+        "items": ["Regresioni", "Klasifikimi", "Inxhinieria e Veçorive", "Vlerësimi i Modelit"]
+      },
+      "data_analytics": {
+        "title": "Analitika e të Dhënave",
+        "items": ["Power BI", "Tableau", "SQL", "Pastrimi i të Dhënave", "EDA"]
+      },
+      "tools": {
+        "title": "Mjetet",
+        "items": ["Git", "GitHub", "VS Code", "Excel"]
+      }
+    }
+  },
+  "projects": {
+    "title": "Projektet e Veçuara",
+    "title_span": "Projektet",
+    "placeholder_desc": "Përshkrimi i projektit bazuar në implementimin teknik dhe rezultatet.",
+    "view_github": "Shih në GitHub",
+    "live_demo": "Demo live",
+    "in_progress": "Në zhvillim",
+    "completed": "Përfunduar"
+  },
+  "certifications": {
+    "title": "Certifikimet",
+    "title_span": "Certifikimet",
+    "verify": "Verifiko Certifikatën"
+  },
+  "badges": {
+    "title": "Distinktivët profesionalë",
+    "title_span": "Distinktivët",
+    "verify": "Shiko distinktivin"
+  },
+  "cv": {
+    "title": "Curriculum Vitae",
+    "title_span": "Vitae",
+    "description": "Shkarko CV-në time profesionale në gjuhën që preferon.",
+    "download": "Shkarko PDF",
+    "view": "Shih PDF",
+    "en": "CV në Anglisht",
+    "sq": "CV në Shqip"
+  },
+  "contact": {
+    "title": "Na Kontaktoni",
+    "title_span": "Kontakti",
+    "description": "Jam gjithmonë i hapur për të diskutuar mundësi të reja, bashkëpunime ose sfida teknike.",
+    "email": "Më dërgo email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "assistant": {
+    "eyebrow": "ASISTENTI AI",
+    "title": "Pyet çfarë të duash",
+    "description": "Bëj pyetje të përgjithshme ose mëso më shumë për punën e Adit.",
+    "status": "Online",
+    "placeholder": "Bëj një pyetje...",
+    "send": "Dërgo mesazhin",
+    "clear": "Pastro bisedën",
+    "open": "Hap asistentin AI",
+    "retry": "Provo përsëri",
+    "close": "Mbyll asistentin AI",
+    "greeting": "Përshëndetje! Pyet për punën, aftësitë, projektet ose përvojën e Adit."
+  },
+  "pipeline": {
+    "eyebrow": "PAMJE E SISTEMIT",
+    "home_title": "Si e nd\u00ebrtoj",
+    "home_description": "Nj\u00eb rrjedh\u00eb e lidhur nga nd\u00ebrfaqet e produktit te p\u00ebrvojat e besueshme t\u00eb AI n\u00eb koh\u00eb reale.",
+    "technology_title": "Teknologjia dhe dor\u00ebzimi",
+    "technology_description": "Arkitektura, rruga e vendosjes dhe rezultatet e matshme pas pun\u00ebs sime."
+  },
+  "footer": {
+    "copyright": "© 2026 Adi Memeti. Të gjitha të drejtat e rezervuara.",
+    "text": "Ndërtuar me pasion për Shkencën e të Dhënave dhe AI."
+  }
+}
